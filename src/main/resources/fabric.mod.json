@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "rarityfx",
+  "version": "${version}",
+  "name": "Rarity FX",
+  "description": "Plays an on-screen animation when you pick up an item. Rarer items get a bigger animation.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.rarityfx.RarityFxClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "fabric-api": "*"
+  }
+}
